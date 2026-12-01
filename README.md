@@ -1,1 +1,2 @@
-# smart-study-daily-budget-guard
+Smart Study & Daily Budget Guard 💡📊
+
